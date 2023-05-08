@@ -1,4 +1,4 @@
-### 2.6.1 Concept 1:Ratana Badigera
+### 2.6.1 Concept 1:Ratana Badiger
 ![image](https://user-images.githubusercontent.com/131332446/236851693-005d0495-575e-4728-a2fa-6b91e8eae339.png)
 ### 2.6.2 Concept 2:Ranjita sharanappa Nayanegali
 ![image](https://user-images.githubusercontent.com/131332446/236852309-5d48210b-4363-4e96-b857-86c5d6bf183c.png)
