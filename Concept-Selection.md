@@ -1,4 +1,4 @@
 ##5.2 Pugh chart
-|Design|Objectives|Weightage|Ratan|Vaishnavi|Shivalingappa|Ranjita|Reference|
-|------|----------|---------|-----|---------|-------------|-------|---------|
-|Astetics|  8  |  ++  |    +   |
+|Design Objectives|Weightage|Ratan|Vaishnavi|Shivalingappa|Ranjita|Reference|
+|----------------|---------|-----|---------|-------------|-------|---------|
+|Aesthetics      |  8      |  ++ |    +    |   +         |    +  |  Datum  | 
